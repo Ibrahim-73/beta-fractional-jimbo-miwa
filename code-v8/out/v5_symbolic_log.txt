@@ -1,0 +1,25 @@
+tanh k=+D residual = 0
+tanh k=-D residual = 0
+coth k=+D residual = 0
+coth k=-D residual = 0
+tan k=Delta=-s^2 residual = 0
+tan k=-Delta=+s^2 residual = 0
+cot k=Delta=-s^2 residual = 0
+cot k=-Delta=+s^2 residual = 0
+rational k=0 residual = 0
+match tanh k=+D 0.e-164
+match tanh k=-D 0.e-164
+match coth k=+D -0.e-164
+match coth k=-D -0.e-164
+match tan k=Delta=-s^2 0.e-165
+match tan k=-Delta=+s^2 0.e-165
+match cot k=Delta=-s^2 -0.e-165
+match cot k=-Delta=+s^2 -0.e-165
+rational match 0
+coth+csch [True, True]
+coth-csch [True, True]
+tan+sec [True, True]
+tan-sec [True, True]
+cot+csc [True, True]
+cot-csc [True, True]
+tanh+isech [True, True]

@@ -1,0 +1,22 @@
+Coefficient equations (phi^4..phi^0):
+   3*A2*(A2 + 2*a*nu**2)/a
+   2*(3*A1*A2 + A1*a*nu**2 + 5*A2*a*mu*nu)/a
+   (6*A0*A2 + 3*A1**2 + 3*A1*a*mu*nu - A2*a*kappa + 8*A2*a*lambda*nu + 4*A2*a*mu**2)/a
+   -(-6*A0*A1 + A1*a*kappa - 2*A1*a*lambda*nu - A1*a*mu**2 - 6*A2*a*lambda*mu)/a
+   -(-3*A0**2 + A0*a*kappa - A1*a*lambda*mu - 2*A2*a*lambda**2)/a
+All solution sets:
+   {'A0': 0, 'A1': 0, 'A2': 0}
+   {'A1': 0, 'A2': 0, 'kappa': 3*A0/a}
+   {'A0': -a*(2*lambda*nu + mu**2)/3, 'A1': -2*a*mu*nu, 'A2': -2*a*nu**2, 'kappa': 4*lambda*nu - mu**2}
+   {'A0': -2*a*lambda*nu, 'A1': -2*a*mu*nu, 'A2': -2*a*nu**2, 'kappa': -4*lambda*nu + mu**2}
+tanh +    aux=0 ansatz-V=0 U'-V=0 residual=0
+tanh -    aux=0 ansatz-V=0 U'-V=0 residual=0
+coth +    aux=0 ansatz-V=0 U'-V=0 residual=0
+coth -    aux=0 ansatz-V=0 U'-V=0 residual=0
+tan +     aux=0 ansatz-V=0 U'-V=0 residual=0
+tan -     aux=0 ansatz-V=0 U'-V=0 residual=0
+cot +     aux=0 ansatz-V=0 U'-V=0 residual=0
+cot -     aux=0 ansatz-V=0 U'-V=0 residual=0
+rational  aux=0 ansatz-V=0 U'-V=0 residual=0
+translation tan + -> cot + difference 0
+translation tan - -> cot - difference 0
